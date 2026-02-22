@@ -36,3 +36,6 @@ To achieve sub-second analysis on massive legal documents, LexRisk leverages a h
 4. **Pre-Computed Demos:** Built-in zero-cost analysis for major platforms (TikTok, X/Twitter) using static JSON generation to save API tokens.
 
 ---
+LexRisk is being built in public. If you spot a bug, want to add a new legal category for the scanner to catch, or want to improve the Llama 3 prompts, feel free to open a Pull Request.
+
+© 2026 Babylon Technologies. Building the future in public.
